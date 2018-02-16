@@ -1,6 +1,6 @@
 # Add Your Own Cool Places!
 
-Fill in information about your favorite place in this [googlesheet](https://docs.google.com/spreadsheets/d/1tnQynN3Ga7QCwc-XkW9P9BUhVSlfrXMFK9F30DAn9pI/edit#gid=0)
+Fill in information about your favorite place in this [googlesheet](https://docs.google.com/spreadsheets/d/1hbCidPNlF2mbI-l4xHH6nt8WJyHXQqWpZ_EAXRylC-4/edit#gid=0)
 
 If you want to get fancy, you can add raw `html` code in the description. See the entry for NY Dosas for an example.
 
